@@ -18,6 +18,17 @@ const PANELS = {
 }
 const FADE = 0.02
 const clamp01 = (v) => Math.max(0, Math.min(1, v))
+
+// Outside links: open in a new tab, and if the browser blocks that (some in-app browsers do),
+// open in this tab instead so the click never does nothing
+const openOut = (e) => {
+  if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return
+  e.preventDefault()
+  const url = e.currentTarget.href
+  const w = window.open(url, '_blank')
+  if (w) w.opener = null
+  else window.location.href = url
+}
 const vis = (p, [a, b]) => Math.min(clamp01((p - a) / FADE), clamp01((b - p) / FADE))
 
 // Section anchors so the nav links land on the right moment
@@ -142,7 +153,7 @@ export default function Journey() {
             </ul>
             {s.proof && <p className="jp__proof">{s.proof}</p>}
             {s.link && (
-              <a className="jp__link" href={s.link.url} target="_blank" rel="noreferrer">
+              <a className="jp__link" href={s.link.url} target="_blank" rel="noreferrer" onClick={openOut}>
                 {s.link.label} <span aria-hidden="true">→</span>
               </a>
             )}
@@ -155,14 +166,14 @@ export default function Journey() {
           <div className="jp__ctas">
             <a className="jp__mail" href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>
             {CONTACT.booking && (
-              <a className="jp__book" href={CONTACT.booking.url} target="_blank" rel="noreferrer">
+              <a className="jp__book" href={CONTACT.booking.url} target="_blank" rel="noreferrer" onClick={openOut}>
                 {CONTACT.booking.label} <span aria-hidden="true">→</span>
               </a>
             )}
           </div>
           <ul className="jp__socials">
             {CONTACT.socials.map((s) => (
-              <li key={s.label}><a href={s.url} target="_blank" rel="noreferrer">{s.label}</a></li>
+              <li key={s.label}><a href={s.url} target="_blank" rel="noreferrer" onClick={openOut}>{s.label}</a></li>
             ))}
           </ul>
         </div>
@@ -182,7 +193,7 @@ export default function Journey() {
             </ul>
             <div className="chd__actions">
               {ch.cta && (
-                <a className="jp__link" href={ch.cta.url} target="_blank" rel="noreferrer">
+                <a className="jp__link" href={ch.cta.url} target="_blank" rel="noreferrer" onClick={openOut}>
                   {ch.cta.label} <span aria-hidden="true">→</span>
                 </a>
               )}
