@@ -3,7 +3,7 @@ export const PROFILE = {
   name: 'DEVESH',
   initials: 'DV',
   signature: 'Devesh',
-  tagline: ['I’m a Jack who', 'never settles', 'for less.'],
+  tagline: ['I’m a jack of', 'all trades who', 'never settles', 'for less.'],
   // Home page: face close-up, and the same shot in the mask (revealed by the cursor lens)
   // Helmet on top; the cursor lens reveals your face underneath
   portrait: '/images/devesh-helmet.webp',

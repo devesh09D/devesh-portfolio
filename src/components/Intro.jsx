@@ -8,7 +8,7 @@ import { createSound } from '../intro/sound.js'
 const BASE = ['D', 'E', 'V']
 const SLOT_A = ['E', 'S', 'H']
 const SLOT_B = ['E', 'L', 'O', 'P', 'E', 'R']
-const LINE = 'I’m a Jack who never settles for less.'
+const LINE = 'I’m a jack of all trades who never settles for less.'
 const GLYPHS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789#%&*+=/<>'
 
 // Beat sheet (seconds from the start of the film)

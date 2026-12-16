@@ -149,7 +149,7 @@ export default function Hero({ start }) {
         <h2 className="hero__tagline">
           {PROFILE.tagline.map((line, i) => (
             <span className="hero__line" key={i}>
-              <span className={i === 1 ? 'is-accent' : undefined}>{line}</span>
+              <span className={i === 2 ? 'is-accent' : undefined}>{line}</span>
             </span>
           ))}
         </h2>
