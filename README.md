@@ -1,5 +1,7 @@
 # Devesh — AI Developer, Founder & Creator
 
+**Live:** https://devesh-d.vercel.app
+
 Personal portfolio: a cinematic intro, a helmet hero where the cursor (or your finger) reveals the face
 underneath, and a scroll-driven 3D journey through the story so far, what I can build for you, and contact.
 
