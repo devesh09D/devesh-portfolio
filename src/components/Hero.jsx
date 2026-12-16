@@ -123,7 +123,6 @@ export default function Hero({ start }) {
         <span className="nav__spacer" aria-hidden="true" />
         <nav className="nav__links" aria-label="Primary">
           <a href="#about">About</a>
-          <a href="#work">Story</a>
           <a href="#services">Services</a>
           <a href="#contact">Contact</a>
         </nav>
@@ -138,7 +137,7 @@ export default function Hero({ start }) {
       {menu && (
         <div className="mnav" role="dialog" aria-modal="true" aria-label="Menu" onClick={() => setMenu(false)}>
           <button type="button" className="mnav__close" autoFocus>Close ✕</button>
-          {[['about', 'About'], ['work', 'Story'], ['services', 'Services'], ['contact', 'Contact']].map(([id, label], i) => (
+          {[['about', 'About'], ['services', 'Services'], ['contact', 'Contact']].map(([id, label], i) => (
             <a key={id} href={`#${id}`}><span>0{i + 1}</span>{label}</a>
           ))}
           <a className="mnav__mail" href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>
