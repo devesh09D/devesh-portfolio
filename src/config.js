@@ -31,7 +31,7 @@ export const CHAPTERS = [
   },
   {
     name: 'Phoenix REC', role: 'Founder & President', when: '2025 – 26',
-    line: 'Founded a campus AI club from scratch: workshops, events and a crew of builders.',
+    line: 'Founded a campus AI club from scratch and grew it with workshops, events and a crew of builders.',
     details: [
       'Started a campus AI club from nothing: the name, the plan, the first members.',
       'Run hands-on workshops, build nights and events that people actually show up for.',

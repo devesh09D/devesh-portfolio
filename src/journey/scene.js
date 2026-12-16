@@ -221,6 +221,8 @@ export async function createJourney(canvas, { chapters, onCardHover, onCardClick
     const t = CARD_T(i, chapters.length), side = i % 2 ? -1 : 1
     const mat = new THREE.MeshBasicMaterial({ transparent: true, opacity: 0.94, side: THREE.DoubleSide, toneMapped: false })
     mat.map = chapterTexture(chapters[i], i)
+    // Slightly below full white, so the bloom glow on the card title stays soft
+    mat.color.setScalar(0.93)
     const m = new THREE.Mesh(cardGeo, mat)
     // On phones the cards are smaller and closer to the middle so they fit the narrow screen
     const p = at(t).add(sideAt(t).multiplyScalar(side * (mobile ? 0.65 : 2.1)))
