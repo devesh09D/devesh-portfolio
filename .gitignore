@@ -1,0 +1,8 @@
+node_modules
+dist
+.env
+.env.local
+# old photos the site no longer uses
+unused-images
+.DS_Store
+Thumbs.db
